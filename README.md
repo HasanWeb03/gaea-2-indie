@@ -75,3 +75,4 @@ Under `%APPDATA%\Gaea\2.0\`, split into `presets`, `hotkeys` and `settings` subf
 Gaea is a product of QuadSpinner. Windows, Visual Studio and OpenVDB are trademarks of their respective owners. Node names, file extensions and CLI tool names referenced here belong to their respective products.
 
 <!-- m:045d9b97e8 -->
+
